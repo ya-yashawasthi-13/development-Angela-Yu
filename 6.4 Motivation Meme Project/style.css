@@ -1,0 +1,32 @@
+body{
+    background-color: saddlebrown;
+}
+#image{
+    img{
+        border: 10px solid rgba(255, 98, 0, 0.805);
+        width: 80%;
+        margin-left: 55px;
+    }
+
+h1{
+    text-align : center ;
+}
+h3{
+    text-align: center;
+}
+}
+
+#goat{
+    img{
+        width: 80%;
+        border: 10px solid rgba(98, 50, 20, 0.805);
+        margin-left: 55px;
+    }
+    h1{
+        text-align: center;
+    }
+    p{
+        text-align: center;
+        font-size: 22px;
+    }
+}
